@@ -1,0 +1,6 @@
+dist
+node_modules
+.idea
+.env
+/src/lib/config/*.json
+/src/lib/config/social-app-204-firebase-adminsdk-fbsvc-3187af05e2.json
